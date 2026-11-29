@@ -1,25 +1,25 @@
 {
   "attribution": "Data: Český hydrometeorologický ústav (ČHMÚ), opendata.chmi.cz",
   "bulletin": {
-    "identifier": "2.49.0.0.203.0.CZ.261128090820.XOCZ50_OKPR_000423",
-    "message_type": "Update",
-    "sent_at": "2026-11-28T10:08:20+01:00",
+    "identifier": "2.49.0.0.203.0.CZ.261129093037.XOCZ50_OKPR_000424",
+    "message_type": "Alert",
+    "sent_at": "2026-11-29T10:30:37+01:00",
     "status": "Actual"
   },
-  "checked_at": "2026-11-29T00:50:45Z",
+  "checked_at": "2026-11-29T12:42:21Z",
   "kind": "official_warning_state",
   "official_page_url": "https://www.chmi.cz/predpoved-pocasi/rizika",
   "schema_version": 1,
-  "source_file": "alert_cap_50_280908.xml",
+  "source_file": "alert_cap_50_290930.xml",
   "source_id": "CHMI_SIVS_CAP",
   "source_index_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/",
   "source_status": "ok",
-  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_280908.xml",
+  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_290930.xml",
   "summary": {
-    "max_color": "green",
+    "max_color": "yellow",
     "nearby_count": 0,
-    "primary_count": 0,
-    "relevant_count": 0
+    "primary_count": 1,
+    "relevant_count": 1
   },
   "territory": {
     "nearby_orp": {
@@ -34,5 +34,44 @@
       "6102": "Havlíčkův Brod"
     }
   },
-  "warnings": []
+  "warnings": [
+    {
+      "area_names": [
+        "Jihočeský kraj (Dačice)",
+        "Kraj Vysočina",
+        "Pardubický kraj (Hlinsko, Polička, Svitavy)"
+      ],
+      "awareness_level": {
+        "color": "yellow",
+        "label": "Moderate",
+        "level": 2,
+        "raw": "2; yellow; Moderate"
+      },
+      "awareness_type": "2; snow-ice",
+      "certainty": "Likely",
+      "description": "V kombinaci sněhu a silnějšího větru se budou tvořit sněhové jazyky.\n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "event": "Rizikové sněhové jevy",
+      "event_codes": {
+        "SIVS": [
+          "VI.1"
+        ]
+      },
+      "expires": "2026-11-30T10:00:00+01:00",
+      "headline": null,
+      "instruction": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
+      "onset": "2026-11-29T10:30:00+01:00",
+      "orp_codes": [
+        "6101",
+        "6102",
+        "6104",
+        "6108",
+        "6111",
+        "6114",
+        "6115"
+      ],
+      "relevance": "primary",
+      "severity": "Moderate",
+      "urgency": "Immediate"
+    }
+  ]
 }
