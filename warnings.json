@@ -1,25 +1,25 @@
 {
   "attribution": "Data: Český hydrometeorologický ústav (ČHMÚ), opendata.chmi.cz",
   "bulletin": {
-    "identifier": "2.49.0.0.203.0.CZ.261201100245.XOCZ50_OKPR_000426",
-    "message_type": "Update",
-    "sent_at": "2026-12-01T11:02:45+01:00",
+    "identifier": "2.49.0.0.203.0.CZ.261202095240.XOCZ50_OKPR_000427",
+    "message_type": "Alert",
+    "sent_at": "2026-12-02T10:52:40+01:00",
     "status": "Actual"
   },
-  "checked_at": "2026-12-01T12:18:54Z",
+  "checked_at": "2026-12-02T13:16:58Z",
   "kind": "official_warning_state",
   "official_page_url": "https://www.chmi.cz/predpoved-pocasi/rizika",
   "schema_version": 1,
-  "source_file": "alert_cap_50_011002.xml",
+  "source_file": "alert_cap_50_020952.xml",
   "source_id": "CHMI_SIVS_CAP",
   "source_index_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/",
   "source_status": "ok",
-  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_011002.xml",
+  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_020952.xml",
   "summary": {
     "max_color": "yellow",
-    "nearby_count": 0,
-    "primary_count": 2,
-    "relevant_count": 2
+    "nearby_count": 1,
+    "primary_count": 0,
+    "relevant_count": 1
   },
   "territory": {
     "nearby_orp": {
@@ -37,53 +37,10 @@
   "warnings": [
     {
       "area_names": [
-        "Kraj Vysočina (Bystřice nad Pernštejnem, Havlíčkův Brod, Chotěboř, Jihlava, Moravské Budějovice, Náměšť nad Oslavou, Nové Město na Moravě, Telč, Třebíč, Velké Meziříčí, Žďár nad Sázavou)",
-        "Královéhradecký kraj (Broumov, Dobruška, Náchod, Nové Město nad Metují, Rychnov nad Kněžnou)",
-        "Liberecký kraj (Jablonec nad Nisou, Liberec, Nový Bor)",
-        "Moravskoslezský kraj (Bílovec, Bohumín, Bruntál, Hlučín, Kravaře, Krnov, Nový Jičín, Odry, Opava, Ostrava, Rýmařov, Vítkov)",
-        "Olomoucký kraj (Hranice, Jeseník)",
-        "Pardubický kraj (Hlinsko, Chrudim, Králíky, Lanškroun, Moravská Třebová, Polička, Svitavy, Žamberk)",
-        "Ústecký kraj (Rumburk, Varnsdorf)"
-      ],
-      "awareness_level": {
-        "color": "yellow",
-        "label": "Moderate",
-        "level": 2,
-        "raw": "2; yellow; Moderate"
-      },
-      "awareness_type": "6; low-temperature",
-      "certainty": "Likely",
-      "description": "Očekáváme silnou zátěž chladem.\n\nRiziko omrzlin, podchlazení. Ztížení venkovních prací. Zvýšená zátěž sociálních služeb (zejména péče o osoby bez domova) a zdravotnického systému (kardiovaskulární problémy u chronických pacientů, zejména s ICHS).",
-      "event": "Silná zátěž chladem",
-      "event_codes": {
-        "SIVS": [
-          "IV.1"
-        ]
-      },
-      "expires": "2026-12-02T09:00:00+01:00",
-      "headline": null,
-      "instruction": "Dbát na vhodné oblečení, omezit venkovní aktivity, zejména v nejchladnější části dne (většinou ráno). Plánovat zvýšenou fyzickou zátěž na teplejší část dne. Sledovat svůj zdravotní stav. Plánovat cesty s ohledem na aktuální situaci v dopravě.",
-      "onset": "2026-12-01T18:00:00+01:00",
-      "orp_codes": [
-        "6101",
-        "6102",
-        "6104",
-        "6108",
-        "6114",
-        "6115"
-      ],
-      "relevance": "primary",
-      "severity": "Moderate",
-      "urgency": "Future"
-    },
-    {
-      "area_names": [
         "Jihomoravský kraj",
-        "Jihočeský kraj (Český Krumlov, Dačice, Jindřichův Hradec, Kaplice, Soběslav, Tábor, Trhové Sviny, Třeboň)",
-        "Kraj Vysočina",
-        "Moravskoslezský kraj",
-        "Olomoucký kraj",
-        "Středočeský kraj (Čáslav, Kutná Hora, Vlašim)",
+        "Kraj Vysočina (Bystřice nad Pernštejnem, Jihlava, Moravské Budějovice, Náměšť nad Oslavou, Nové Město na Moravě, Telč, Třebíč, Velké Meziříčí, Žďár nad Sázavou)",
+        "Olomoucký kraj (Hranice, Konice, Lipník nad Bečvou, Litovel, Mohelnice, Olomouc, Prostějov, Přerov, Šternberk, Šumperk, Uničov, Zábřeh)",
+        "Pardubický kraj (Moravská Třebová, Polička, Svitavy)",
         "Zlínský kraj"
       ],
       "awareness_level": {
@@ -94,27 +51,24 @@
       },
       "awareness_type": "6; low-temperature",
       "certainty": "Likely",
-      "description": "Při déletrvajícím vyjasnění a slabém větru očekáváme minimální teploty pod -12 °C.\n\nMožné komplikace zejména v kolejové dopravě. Počínající deformace kolejnic, zamrzání výhybek v kolejové dopravě. Možné poruchy vodovodních řadů.",
+      "description": "V případě vyjasněné oblohy teplota klesne pod -12 °C.\n\nMožné komplikace zejména v kolejové dopravě. Počínající deformace kolejnic, zamrzání výhybek v kolejové dopravě. Možné poruchy vodovodních řadů.",
       "event": "Silný mráz",
       "event_codes": {
         "SIVS": [
           "II.1"
         ]
       },
-      "expires": "2026-12-02T09:00:00+01:00",
+      "expires": "2026-12-03T08:00:00+01:00",
       "headline": null,
       "instruction": "Prověřit funkčnost všech systémů vytápění a systémů záložních zdrojů energie u citlivých provozů. Pečlivě plánovat cesty a sledovat aktuální situaci v dopravě, u elektromobilů sledovat stav nabití akumulátoru a včas dobíjet.",
-      "onset": "2026-12-01T20:00:00+01:00",
+      "onset": "2026-12-02T21:00:00+01:00",
       "orp_codes": [
         "6101",
-        "6102",
-        "6104",
         "6108",
-        "6111",
         "6114",
         "6115"
       ],
-      "relevance": "primary",
+      "relevance": "nearby",
       "severity": "Moderate",
       "urgency": "Future"
     }
