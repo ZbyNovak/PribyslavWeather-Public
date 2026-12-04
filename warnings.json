@@ -1,25 +1,25 @@
 {
   "attribution": "Data: Český hydrometeorologický ústav (ČHMÚ), opendata.chmi.cz",
   "bulletin": {
-    "identifier": "2.49.0.0.203.0.CZ.261203084727.XOCZ50_OKPR_000428",
-    "message_type": "Update",
-    "sent_at": "2026-12-03T09:47:27+01:00",
+    "identifier": "2.49.0.0.203.0.CZ.261204092834.XOCZ50_OKPR_000429",
+    "message_type": "Alert",
+    "sent_at": "2026-12-04T10:28:34+01:00",
     "status": "Actual"
   },
-  "checked_at": "2026-12-03T17:32:18Z",
+  "checked_at": "2026-12-04T10:00:16Z",
   "kind": "official_warning_state",
   "official_page_url": "https://www.chmi.cz/predpoved-pocasi/rizika",
   "schema_version": 1,
-  "source_file": "alert_cap_50_030847.xml",
+  "source_file": "alert_cap_50_040928.xml",
   "source_id": "CHMI_SIVS_CAP",
   "source_index_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/",
   "source_status": "ok",
-  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_030847.xml",
+  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_040928.xml",
   "summary": {
-    "max_color": "green",
+    "max_color": "yellow",
     "nearby_count": 0,
-    "primary_count": 0,
-    "relevant_count": 0
+    "primary_count": 1,
+    "relevant_count": 1
   },
   "territory": {
     "nearby_orp": {
@@ -34,5 +34,48 @@
       "6102": "Havlíčkův Brod"
     }
   },
-  "warnings": []
+  "warnings": [
+    {
+      "area_names": [
+        "Kraj Vysočina (Bystřice nad Pernštejnem, Havlíčkův Brod, Humpolec, Chotěboř, Jihlava, Náměšť nad Oslavou, Nové Město na Moravě, Světlá nad Sázavou, Třebíč, Velké Meziříčí, Žďár nad Sázavou)",
+        "Královéhradecký kraj",
+        "Liberecký kraj (Frýdlant, Jablonec nad Nisou, Jilemnice, Liberec, Semily, Tanvald, Turnov, Železný Brod)",
+        "Moravskoslezský kraj",
+        "Olomoucký kraj (Hranice, Jeseník, Lipník nad Bečvou, Litovel, Mohelnice, Olomouc, Přerov, Šternberk, Šumperk, Uničov, Zábřeh)",
+        "Pardubický kraj",
+        "Zlínský kraj (Bystřice pod Hostýnem, Holešov, Otrokovice, Rožnov pod Radhoštěm, Valašské Meziříčí, Vizovice, Vsetín, Zlín)"
+      ],
+      "awareness_level": {
+        "color": "yellow",
+        "label": "Moderate",
+        "level": 2,
+        "raw": "2; yellow; Moderate"
+      },
+      "awareness_type": "2; snow-ice",
+      "certainty": "Likely",
+      "description": "Kluzké komunikace v důsledku namrznutí.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "event": "Kluzké povrchy",
+      "event_codes": {
+        "SIVS": [
+          "VII.1"
+        ]
+      },
+      "expires": "2026-12-07T10:00:00+01:00",
+      "headline": null,
+      "instruction": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
+      "onset": "2026-12-04T10:26:27+01:00",
+      "orp_codes": [
+        "6101",
+        "6102",
+        "6104",
+        "6108",
+        "6111",
+        "6114",
+        "6115"
+      ],
+      "relevance": "primary",
+      "severity": "Moderate",
+      "urgency": "Immediate"
+    }
+  ]
 }
