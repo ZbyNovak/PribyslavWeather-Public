@@ -1,20 +1,20 @@
 {
   "attribution": "Data: Český hydrometeorologický ústav (ČHMÚ), opendata.chmi.cz",
   "bulletin": {
-    "identifier": "2.49.0.0.203.0.CZ.261204092834.XOCZ50_OKPR_000429",
-    "message_type": "Alert",
-    "sent_at": "2026-12-04T10:28:34+01:00",
+    "identifier": "2.49.0.0.203.0.CZ.261205093102.XOCZ50_OKPR_000430",
+    "message_type": "Update",
+    "sent_at": "2026-12-05T10:31:02+01:00",
     "status": "Actual"
   },
-  "checked_at": "2026-12-05T04:45:13Z",
+  "checked_at": "2026-12-05T16:37:20Z",
   "kind": "official_warning_state",
   "official_page_url": "https://www.chmi.cz/predpoved-pocasi/rizika",
   "schema_version": 1,
-  "source_file": "alert_cap_50_040928.xml",
+  "source_file": "alert_cap_50_050931.xml",
   "source_id": "CHMI_SIVS_CAP",
   "source_index_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/",
   "source_status": "ok",
-  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_040928.xml",
+  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_050931.xml",
   "summary": {
     "max_color": "yellow",
     "nearby_count": 0,
@@ -37,13 +37,20 @@
   "warnings": [
     {
       "area_names": [
-        "Kraj Vysočina (Bystřice nad Pernštejnem, Havlíčkův Brod, Humpolec, Chotěboř, Jihlava, Náměšť nad Oslavou, Nové Město na Moravě, Světlá nad Sázavou, Třebíč, Velké Meziříčí, Žďár nad Sázavou)",
+        "Hlavní město Praha",
+        "Jihomoravský kraj",
+        "Jihočeský kraj",
+        "Karlovarský kraj",
+        "Kraj Vysočina",
         "Královéhradecký kraj",
-        "Liberecký kraj (Frýdlant, Jablonec nad Nisou, Jilemnice, Liberec, Semily, Tanvald, Turnov, Železný Brod)",
+        "Liberecký kraj",
         "Moravskoslezský kraj",
-        "Olomoucký kraj (Hranice, Jeseník, Lipník nad Bečvou, Litovel, Mohelnice, Olomouc, Přerov, Šternberk, Šumperk, Uničov, Zábřeh)",
+        "Olomoucký kraj",
         "Pardubický kraj",
-        "Zlínský kraj (Bystřice pod Hostýnem, Holešov, Otrokovice, Rožnov pod Radhoštěm, Valašské Meziříčí, Vizovice, Vsetín, Zlín)"
+        "Plzeňský kraj",
+        "Středočeský kraj",
+        "Zlínský kraj",
+        "Ústecký kraj"
       ],
       "awareness_level": {
         "color": "yellow",
@@ -63,7 +70,7 @@
       "expires": "2026-12-07T10:00:00+01:00",
       "headline": null,
       "instruction": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
-      "onset": "2026-12-04T10:26:27+01:00",
+      "onset": "2026-12-05T10:29:57+01:00",
       "orp_codes": [
         "6101",
         "6102",
