@@ -1,25 +1,25 @@
 {
   "attribution": "Data: Český hydrometeorologický ústav (ČHMÚ), opendata.chmi.cz",
   "bulletin": {
-    "identifier": "2.49.0.0.203.0.CZ.261205093102.XOCZ50_OKPR_000430",
+    "identifier": "2.49.0.0.203.0.CZ.261206092331.XOCZ50_OKPR_000431",
     "message_type": "Update",
-    "sent_at": "2026-12-05T10:31:02+01:00",
+    "sent_at": "2026-12-06T10:23:31+01:00",
     "status": "Actual"
   },
-  "checked_at": "2026-12-06T01:16:34Z",
+  "checked_at": "2026-12-06T12:40:26Z",
   "kind": "official_warning_state",
   "official_page_url": "https://www.chmi.cz/predpoved-pocasi/rizika",
   "schema_version": 1,
-  "source_file": "alert_cap_50_050931.xml",
+  "source_file": "alert_cap_50_060923.xml",
   "source_id": "CHMI_SIVS_CAP",
   "source_index_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/",
   "source_status": "ok",
-  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_050931.xml",
+  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_060923.xml",
   "summary": {
     "max_color": "yellow",
     "nearby_count": 0,
-    "primary_count": 1,
-    "relevant_count": 1
+    "primary_count": 2,
+    "relevant_count": 2
   },
   "territory": {
     "nearby_orp": {
@@ -70,7 +70,7 @@
       "expires": "2026-12-07T10:00:00+01:00",
       "headline": null,
       "instruction": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
-      "onset": "2026-12-05T10:29:57+01:00",
+      "onset": "2026-12-06T10:21:09+01:00",
       "orp_codes": [
         "6101",
         "6102",
@@ -83,6 +83,55 @@
       "relevance": "primary",
       "severity": "Moderate",
       "urgency": "Immediate"
+    },
+    {
+      "area_names": [
+        "Hlavní město Praha",
+        "Jihomoravský kraj",
+        "Jihočeský kraj",
+        "Karlovarský kraj",
+        "Kraj Vysočina",
+        "Královéhradecký kraj",
+        "Liberecký kraj",
+        "Moravskoslezský kraj",
+        "Olomoucký kraj",
+        "Pardubický kraj",
+        "Plzeňský kraj",
+        "Středočeský kraj",
+        "Zlínský kraj",
+        "Ústecký kraj"
+      ],
+      "awareness_level": {
+        "color": "yellow",
+        "label": "Moderate",
+        "level": 2,
+        "raw": "2; yellow; Moderate"
+      },
+      "awareness_type": "11; unknown",
+      "certainty": "Unknown",
+      "description": "Předběžné varování.\n\nV úterý 8. 12. možné komplikace v dopravě kvůli lokálně vznikající ledovce, ve středu 9. 12. hlavně v Čechách tvorba souvislé sněhové pokrývky a možné komplikace v dopravě.",
+      "event": "Výhled jevů",
+      "event_codes": {
+        "SIVS": [
+          "OUTLOOK"
+        ]
+      },
+      "expires": "2026-12-10T00:00:00+01:00",
+      "headline": null,
+      "instruction": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "onset": "2026-12-08T00:00:00+01:00",
+      "orp_codes": [
+        "6101",
+        "6102",
+        "6104",
+        "6108",
+        "6111",
+        "6114",
+        "6115"
+      ],
+      "relevance": "primary",
+      "severity": "Unknown",
+      "urgency": "Future"
     }
   ]
 }
