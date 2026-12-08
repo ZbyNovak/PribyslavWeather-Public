@@ -1,20 +1,20 @@
 {
   "attribution": "Data: Český hydrometeorologický ústav (ČHMÚ), opendata.chmi.cz",
   "bulletin": {
-    "identifier": "2.49.0.0.203.0.CZ.261207090450.XOCZ50_OKPR_000432",
+    "identifier": "2.49.0.0.203.0.CZ.261208103522.XOCZ50_OKPR_000433",
     "message_type": "Update",
-    "sent_at": "2026-12-07T10:04:50+01:00",
+    "sent_at": "2026-12-08T11:35:22+01:00",
     "status": "Actual"
   },
-  "checked_at": "2026-12-08T08:38:28Z",
+  "checked_at": "2026-12-08T22:39:14Z",
   "kind": "official_warning_state",
   "official_page_url": "https://www.chmi.cz/predpoved-pocasi/rizika",
   "schema_version": 1,
-  "source_file": "alert_cap_50_070904.xml",
+  "source_file": "alert_cap_50_081035.xml",
   "source_id": "CHMI_SIVS_CAP",
   "source_index_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/",
   "source_status": "ok",
-  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_070904.xml",
+  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_081035.xml",
   "summary": {
     "max_color": "yellow",
     "nearby_count": 0,
@@ -37,7 +37,6 @@
   "warnings": [
     {
       "area_names": [
-        "Hlavní město Praha",
         "Jihomoravský kraj",
         "Jihočeský kraj",
         "Karlovarský kraj",
@@ -48,9 +47,9 @@
         "Olomoucký kraj",
         "Pardubický kraj",
         "Plzeňský kraj",
-        "Středočeský kraj",
+        "Středočeský kraj (Benešov, Beroun, Čáslav, Dobříš, Hořovice, Kolín, Kutná Hora, Mladá Boleslav, Mnichovo Hradiště, Nymburk, Poděbrady, Příbram, Rakovník, Říčany, Sedlčany, Vlašim, Votice)",
         "Zlínský kraj",
-        "Ústecký kraj"
+        "Ústecký kraj (Bílina, Děčín, Chomutov, Kadaň, Litoměřice, Litvínov, Louny, Lovosice, Most, Podbořany, Rumburk, Teplice, Ústí nad Labem, Varnsdorf, Žatec)"
       ],
       "awareness_level": {
         "color": "yellow",
@@ -60,17 +59,17 @@
       },
       "awareness_type": "2; snow-ice",
       "certainty": "Likely",
-      "description": "Kluzké komunikace v důsledku namrznutí.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "description": "Kluzké komunikace v důsledku tvorby ledovky, v noci na středu a ještě dopoledne ve středu kvůli tvorbě náledí a zmrazků.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
       "event": "Kluzké povrchy",
       "event_codes": {
         "SIVS": [
           "VII.1"
         ]
       },
-      "expires": "2026-12-09T00:00:00+01:00",
+      "expires": "2026-12-09T09:00:00+01:00",
       "headline": null,
       "instruction": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
-      "onset": "2026-12-07T10:02:28+01:00",
+      "onset": "2026-12-08T11:31:13+01:00",
       "orp_codes": [
         "6101",
         "6102",
@@ -86,20 +85,13 @@
     },
     {
       "area_names": [
-        "Hlavní město Praha",
-        "Jihomoravský kraj",
-        "Jihočeský kraj",
-        "Karlovarský kraj",
-        "Kraj Vysočina",
+        "Jihočeský kraj (Jindřichův Hradec, Soběslav, Tábor, Třeboň)",
+        "Kraj Vysočina (Bystřice nad Pernštejnem, Havlíčkův Brod, Humpolec, Chotěboř, Jihlava, Nové Město na Moravě, Pacov, Pelhřimov, Světlá nad Sázavou, Telč, Žďár nad Sázavou)",
         "Královéhradecký kraj",
-        "Liberecký kraj",
-        "Moravskoslezský kraj",
-        "Olomoucký kraj",
-        "Pardubický kraj",
-        "Plzeňský kraj",
-        "Středočeský kraj",
-        "Zlínský kraj",
-        "Ústecký kraj"
+        "Liberecký kraj (Frýdlant, Jablonec nad Nisou, Jilemnice, Liberec, Semily, Tanvald, Turnov, Železný Brod)",
+        "Pardubický kraj (Česká Třebová, Hlinsko, Holice, Chrudim, Lanškroun, Litomyšl, Pardubice, Polička, Přelouč, Svitavy, Ústí nad Orlicí, Vysoké Mýto, Žamberk)",
+        "Středočeský kraj (Benešov, Čáslav, Kolín, Kutná Hora, Mladá Boleslav, Mnichovo Hradiště, Nymburk, Poděbrady, Říčany, Vlašim, Votice)",
+        "Ústecký kraj (Rumburk, Varnsdorf)"
       ],
       "awareness_level": {
         "color": "yellow",
@@ -107,30 +99,29 @@
         "level": 2,
         "raw": "2; yellow; Moderate"
       },
-      "awareness_type": "11; unknown",
-      "certainty": "Unknown",
-      "description": "Předběžné varování.\n\nVe středu 9. 12. hlavně v Čechách tvorba souvislé sněhové pokrývky a možné komplikace v dopravě.",
-      "event": "Výhled jevů",
+      "awareness_type": "2; snow-ice",
+      "certainty": "Likely",
+      "description": "Sněžení s tvorbou sněhové pokrývky o výšce 5 až 15 cm. \n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "event": "Rizikové sněhové jevy",
       "event_codes": {
         "SIVS": [
-          "OUTLOOK"
+          "VI.1"
         ]
       },
-      "expires": "2026-12-10T00:00:00+01:00",
+      "expires": "2026-12-09T22:00:00+01:00",
       "headline": null,
-      "instruction": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
-      "onset": "2026-12-09T00:00:00+01:00",
+      "instruction": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
+      "onset": "2026-12-09T09:00:00+01:00",
       "orp_codes": [
         "6101",
         "6102",
         "6104",
         "6108",
         "6111",
-        "6114",
         "6115"
       ],
       "relevance": "primary",
-      "severity": "Unknown",
+      "severity": "Moderate",
       "urgency": "Future"
     }
   ]
