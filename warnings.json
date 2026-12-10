@@ -1,25 +1,25 @@
 {
   "attribution": "Data: Český hydrometeorologický ústav (ČHMÚ), opendata.chmi.cz",
   "bulletin": {
-    "identifier": "2.49.0.0.203.0.CZ.261209090907.XOCZ50_OKPR_000434",
+    "identifier": "2.49.0.0.203.0.CZ.261210100441.XOCZ50_OKPR_000435",
     "message_type": "Update",
-    "sent_at": "2026-12-09T10:09:07+01:00",
+    "sent_at": "2026-12-10T11:04:41+01:00",
     "status": "Actual"
   },
-  "checked_at": "2026-12-10T01:46:30Z",
+  "checked_at": "2026-12-10T18:59:15Z",
   "kind": "official_warning_state",
   "official_page_url": "https://www.chmi.cz/predpoved-pocasi/rizika",
   "schema_version": 1,
-  "source_file": "alert_cap_50_090909.xml",
+  "source_file": "alert_cap_50_101004.xml",
   "source_id": "CHMI_SIVS_CAP",
   "source_index_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/",
   "source_status": "ok",
-  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_090909.xml",
+  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_101004.xml",
   "summary": {
     "max_color": "yellow",
     "nearby_count": 0,
-    "primary_count": 1,
-    "relevant_count": 1
+    "primary_count": 2,
+    "relevant_count": 2
   },
   "territory": {
     "nearby_orp": {
@@ -37,15 +37,13 @@
   "warnings": [
     {
       "area_names": [
-        "Hlavní město Praha",
         "Jihomoravský kraj",
-        "Jihočeský kraj",
-        "Karlovarský kraj",
+        "Jihočeský kraj (Dačice, Jindřichův Hradec)",
         "Kraj Vysočina",
-        "Pardubický kraj",
-        "Plzeňský kraj",
-        "Středočeský kraj",
-        "Ústecký kraj"
+        "Královéhradecký kraj (Hořice, Hradec Králové, Nový Bydžov)",
+        "Moravskoslezský kraj (Krnov)",
+        "Olomoucký kraj (Jeseník, Konice, Prostějov)",
+        "Pardubický kraj (Hlinsko, Holice, Chrudim, Litomyšl, Moravská Třebová, Pardubice, Polička, Přelouč, Svitavy, Vysoké Mýto)"
       ],
       "awareness_level": {
         "color": "yellow",
@@ -53,19 +51,19 @@
         "level": 2,
         "raw": "2; yellow; Moderate"
       },
-      "awareness_type": "11; unknown",
-      "certainty": "Unknown",
-      "description": "V noci na pátek a v pátek ráno a dopoledne (11. 12.) zesílí v souvislosti s přechodem studené fronty západní, postupně severozápadní vítr, v nárazech může dosahovat až 20 m/s (70 km/h). Toto je předběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
-      "event": "Výhled jevů",
+      "awareness_type": "1; Wind",
+      "certainty": "Likely",
+      "description": "Silný severozápadní vítr s nárazy kolem 20 m/s (kolem 70 km/h).\n\nMožné komplikace v energetice, lesním hospodářství a dopravě. Možná poškození stromů a lesních porostů. Možné menší škody na energetické infrastruktuře, majetku a zejména starších budovách. Riziko úrazu uvolněnými předměty a zlomenými větvemi. Možné komplikace v dopravě.",
+      "event": "Silný vítr",
       "event_codes": {
         "SIVS": [
-          "OUTLOOK"
+          "V.1"
         ]
       },
-      "expires": "2026-12-11T12:00:00+01:00",
+      "expires": "2026-12-11T07:00:00+01:00",
       "headline": null,
-      "instruction": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
-      "onset": "2026-12-11T00:00:00+01:00",
+      "instruction": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
+      "onset": "2026-12-11T06:00:00+01:00",
       "orp_codes": [
         "6101",
         "6102",
@@ -76,7 +74,49 @@
         "6115"
       ],
       "relevance": "primary",
-      "severity": "Unknown",
+      "severity": "Moderate",
+      "urgency": "Future"
+    },
+    {
+      "area_names": [
+        "Jihomoravský kraj",
+        "Jihočeský kraj (Dačice, Jindřichův Hradec)",
+        "Kraj Vysočina",
+        "Královéhradecký kraj (Hořice, Hradec Králové, Nový Bydžov)",
+        "Moravskoslezský kraj (Krnov)",
+        "Olomoucký kraj (Jeseník, Konice, Prostějov)",
+        "Pardubický kraj (Hlinsko, Holice, Chrudim, Litomyšl, Moravská Třebová, Pardubice, Polička, Přelouč, Svitavy, Vysoké Mýto)"
+      ],
+      "awareness_level": {
+        "color": "yellow",
+        "label": "Moderate",
+        "level": 2,
+        "raw": "2; yellow; Moderate"
+      },
+      "awareness_type": "1; Wind",
+      "certainty": "Likely",
+      "description": "Silný severozápadní vítr s nárazy 15 až 20 m/s (55 až 70 km/h).\n\nMožné komplikace v energetice, lesním hospodářství a dopravě. Možná poškození stromů a lesních porostů. Možné menší škody na energetické infrastruktuře, majetku a zejména starších budovách. Riziko úrazu uvolněnými předměty a zlomenými větvemi. Možné komplikace v dopravě.",
+      "event": "Silný vítr",
+      "event_codes": {
+        "SIVS": [
+          "V.1"
+        ]
+      },
+      "expires": "2026-12-11T14:00:00+01:00",
+      "headline": null,
+      "instruction": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
+      "onset": "2026-12-11T07:00:00+01:00",
+      "orp_codes": [
+        "6101",
+        "6102",
+        "6104",
+        "6108",
+        "6111",
+        "6114",
+        "6115"
+      ],
+      "relevance": "primary",
+      "severity": "Moderate",
       "urgency": "Future"
     }
   ]
