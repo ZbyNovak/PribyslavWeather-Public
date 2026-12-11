@@ -6,7 +6,7 @@
     "sent_at": "2026-12-10T11:04:41+01:00",
     "status": "Actual"
   },
-  "checked_at": "2026-12-10T18:59:15Z",
+  "checked_at": "2026-12-11T09:53:13Z",
   "kind": "official_warning_state",
   "official_page_url": "https://www.chmi.cz/predpoved-pocasi/rizika",
   "schema_version": 1,
@@ -18,8 +18,8 @@
   "summary": {
     "max_color": "yellow",
     "nearby_count": 0,
-    "primary_count": 2,
-    "relevant_count": 2
+    "primary_count": 1,
+    "relevant_count": 1
   },
   "territory": {
     "nearby_orp": {
@@ -35,48 +35,6 @@
     }
   },
   "warnings": [
-    {
-      "area_names": [
-        "Jihomoravský kraj",
-        "Jihočeský kraj (Dačice, Jindřichův Hradec)",
-        "Kraj Vysočina",
-        "Královéhradecký kraj (Hořice, Hradec Králové, Nový Bydžov)",
-        "Moravskoslezský kraj (Krnov)",
-        "Olomoucký kraj (Jeseník, Konice, Prostějov)",
-        "Pardubický kraj (Hlinsko, Holice, Chrudim, Litomyšl, Moravská Třebová, Pardubice, Polička, Přelouč, Svitavy, Vysoké Mýto)"
-      ],
-      "awareness_level": {
-        "color": "yellow",
-        "label": "Moderate",
-        "level": 2,
-        "raw": "2; yellow; Moderate"
-      },
-      "awareness_type": "1; Wind",
-      "certainty": "Likely",
-      "description": "Silný severozápadní vítr s nárazy kolem 20 m/s (kolem 70 km/h).\n\nMožné komplikace v energetice, lesním hospodářství a dopravě. Možná poškození stromů a lesních porostů. Možné menší škody na energetické infrastruktuře, majetku a zejména starších budovách. Riziko úrazu uvolněnými předměty a zlomenými větvemi. Možné komplikace v dopravě.",
-      "event": "Silný vítr",
-      "event_codes": {
-        "SIVS": [
-          "V.1"
-        ]
-      },
-      "expires": "2026-12-11T07:00:00+01:00",
-      "headline": null,
-      "instruction": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
-      "onset": "2026-12-11T06:00:00+01:00",
-      "orp_codes": [
-        "6101",
-        "6102",
-        "6104",
-        "6108",
-        "6111",
-        "6114",
-        "6115"
-      ],
-      "relevance": "primary",
-      "severity": "Moderate",
-      "urgency": "Future"
-    },
     {
       "area_names": [
         "Jihomoravský kraj",
