@@ -1,20 +1,20 @@
 {
   "attribution": "Data: Český hydrometeorologický ústav (ČHMÚ), opendata.chmi.cz",
   "bulletin": {
-    "identifier": "2.49.0.0.203.0.CZ.261211100438.XOCZ50_OKPR_000436",
+    "identifier": "2.49.0.0.203.0.CZ.261212103844.XOCZ50_OKPR_000437",
     "message_type": "Update",
-    "sent_at": "2026-12-11T11:04:38+01:00",
+    "sent_at": "2026-12-12T11:38:44+01:00",
     "status": "Actual"
   },
-  "checked_at": "2026-12-12T04:32:17Z",
+  "checked_at": "2026-12-12T23:23:40Z",
   "kind": "official_warning_state",
   "official_page_url": "https://www.chmi.cz/predpoved-pocasi/rizika",
   "schema_version": 1,
-  "source_file": "alert_cap_50_111004.xml",
+  "source_file": "alert_cap_50_121038.xml",
   "source_id": "CHMI_SIVS_CAP",
   "source_index_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/",
   "source_status": "ok",
-  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_111004.xml",
+  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_121038.xml",
   "summary": {
     "max_color": "green",
     "nearby_count": 0,
