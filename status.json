@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T19:16:23+01:00",
-  "data_updated_at": "2026-12-23T18:14:43Z",
+  "generated_at": "2026-12-24T00:53:47+01:00",
+  "data_updated_at": "2026-12-23T23:52:08Z",
   "feed_runs": {
     "ALADIN": {
-      "run_key": "20261223T120000Z-f46037ee",
-      "run_signature": "f46037ee5c9eee9a00a596d26aa0732df0c9b05e80a212f0a283e77094ecd39b"
+      "run_key": "20261223T180000Z-aad6ecea",
+      "run_signature": "aad6ecea83bfe49303248fb71e4e7c15f10892e7374279e198f4252190cbd4d2"
     },
     "ICON": {
-      "run_key": "20261223T150000Z-2bcb1370",
-      "run_signature": "2bcb1370fcb71f75d12c2050fe86be350e2ab6f638f7919ed980ee3fddf3ad8b"
+      "run_key": "20261223T210000Z-dc64968d",
+      "run_signature": "dc64968d1081bf971807dfe9e19403c29b91d6b9e25fb20c6d7063430f35d3a1"
     },
     "MOSMIX": {
-      "run_key": "20261223T150000Z-eafc3abd",
-      "run_signature": "eafc3abd16dcb655e7d374c95e82052de5d6ff0591c3c5864835e937442c9685"
+      "run_key": "20261223T210000Z-87e969f7",
+      "run_signature": "87e969f7aa584ab81b9e6f4292e4e44f0422ff69e965cec1b60d6b4651fca9dc"
     }
   },
   "status": "ok",
-  "published_at": "2026-12-23T19:16:23+01:00"
+  "published_at": "2026-12-24T00:53:47+01:00"
 }
