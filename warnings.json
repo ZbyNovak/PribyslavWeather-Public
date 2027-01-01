@@ -1,20 +1,20 @@
 {
   "attribution": "Data: Český hydrometeorologický ústav (ČHMÚ), opendata.chmi.cz",
   "bulletin": {
-    "identifier": "2.49.0.0.203.0.CZ.261231101912.XOCZ50_OKPR_000455",
+    "identifier": "2.49.0.0.203.0.CZ.270101095426.XOCZ50_OKPR_000001",
     "message_type": "Update",
-    "sent_at": "2026-12-31T11:19:12+01:00",
+    "sent_at": "2027-01-01T10:54:26+01:00",
     "status": "Actual"
   },
-  "checked_at": "2027-01-01T00:57:21Z",
+  "checked_at": "2027-01-01T11:53:19Z",
   "kind": "official_warning_state",
   "official_page_url": "https://www.chmi.cz/predpoved-pocasi/rizika",
   "schema_version": 1,
-  "source_file": "alert_cap_50_311019.xml",
+  "source_file": "alert_cap_50_010954.xml",
   "source_id": "CHMI_SIVS_CAP",
   "source_index_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/",
   "source_status": "ok",
-  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_311019.xml",
+  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_010954.xml",
   "summary": {
     "max_color": "yellow",
     "nearby_count": 0,
@@ -38,18 +38,17 @@
     {
       "area_names": [
         "Hlavní město Praha",
+        "Jihomoravský kraj (Boskovice, Veselí nad Moravou, Znojmo)",
         "Jihočeský kraj (České Budějovice, Dačice, Jindřichův Hradec, Milevsko, Písek, Soběslav, Tábor, Trhové Sviny, Třeboň, Týn nad Vltavou, Vodňany)",
-        "Karlovarský kraj",
         "Kraj Vysočina",
         "Královéhradecký kraj",
         "Liberecký kraj",
         "Moravskoslezský kraj (Bílovec, Bohumín, Český Těšín, Havířov, Hlučín, Karviná, Nový Jičín, Odry, Orlová, Ostrava, Rýmařov, Vítkov)",
         "Olomoucký kraj (Hranice, Lipník nad Bečvou, Mohelnice, Přerov, Šumperk, Zábřeh)",
         "Pardubický kraj",
-        "Plzeňský kraj (Kralovice, Nýřany, Stříbro, Tachov)",
-        "Středočeský kraj (Benešov, Beroun, Brandýs nad Labem-Stará Boleslav, Čáslav, Černošice, Český Brod, Dobříš, Kladno, Kolín, Kralupy nad Vltavou, Kutná Hora, Lysá nad Labem, Mělník, Mladá Boleslav, Mnichovo Hradiště, Neratovice, Nymburk, Poděbrady, Rakovník, Říčany, Sedlčany, Slaný, Vlašim, Votice)",
+        "Středočeský kraj (Benešov, Beroun, Brandýs nad Labem-Stará Boleslav, Čáslav, Černošice, Český Brod, Dobříš, Kladno, Kolín, Kralupy nad Vltavou, Kutná Hora, Lysá nad Labem, Mělník, Mladá Boleslav, Mnichovo Hradiště, Neratovice, Nymburk, Poděbrady, Říčany, Sedlčany, Slaný, Vlašim, Votice)",
         "Zlínský kraj",
-        "Ústecký kraj"
+        "Ústecký kraj (Bílina, Děčín, Litoměřice, Litvínov, Louny, Lovosice, Most, Roudnice nad Labem, Rumburk, Teplice, Ústí nad Labem, Varnsdorf, Žatec)"
       ],
       "awareness_level": {
         "color": "yellow",
@@ -69,7 +68,7 @@
       "expires": "2027-01-02T13:00:00+01:00",
       "headline": null,
       "instruction": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
-      "onset": "2027-01-01T20:00:00+01:00",
+      "onset": "2027-01-01T19:00:00+01:00",
       "orp_codes": [
         "6101",
         "6102",
