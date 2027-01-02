@@ -1,25 +1,25 @@
 {
   "attribution": "Data: Český hydrometeorologický ústav (ČHMÚ), opendata.chmi.cz",
   "bulletin": {
-    "identifier": "2.49.0.0.203.0.CZ.270101095426.XOCZ50_OKPR_000001",
+    "identifier": "2.49.0.0.203.0.CZ.270102091607.XOCZ50_OKPR_000002",
     "message_type": "Update",
-    "sent_at": "2027-01-01T10:54:26+01:00",
+    "sent_at": "2027-01-02T10:16:07+01:00",
     "status": "Actual"
   },
-  "checked_at": "2027-01-02T03:43:27Z",
+  "checked_at": "2027-01-02T10:54:25Z",
   "kind": "official_warning_state",
   "official_page_url": "https://www.chmi.cz/predpoved-pocasi/rizika",
   "schema_version": 1,
-  "source_file": "alert_cap_50_010954.xml",
+  "source_file": "alert_cap_50_020916.xml",
   "source_id": "CHMI_SIVS_CAP",
   "source_index_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/",
   "source_status": "ok",
-  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_010954.xml",
+  "source_url": "https://opendata.chmi.cz/meteorology/weather/alerts/cap/alert_cap_50_020916.xml",
   "summary": {
     "max_color": "yellow",
-    "nearby_count": 0,
+    "nearby_count": 1,
     "primary_count": 1,
-    "relevant_count": 1
+    "relevant_count": 2
   },
   "territory": {
     "nearby_orp": {
@@ -68,7 +68,7 @@
       "expires": "2027-01-02T13:00:00+01:00",
       "headline": null,
       "instruction": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
-      "onset": "2027-01-01T19:00:00+01:00",
+      "onset": "2027-01-02T10:12:28+01:00",
       "orp_codes": [
         "6101",
         "6102",
@@ -80,6 +80,41 @@
       ],
       "relevance": "primary",
       "severity": "Moderate",
+      "urgency": "Immediate"
+    },
+    {
+      "area_names": [
+        "Jihomoravský kraj",
+        "Kraj Vysočina (Bystřice nad Pernštejnem, Moravské Budějovice, Náměšť nad Oslavou, Třebíč, Velké Meziříčí)",
+        "Moravskoslezský kraj (Kravaře, Odry, Opava, Vítkov)",
+        "Olomoucký kraj (Hranice, Lipník nad Bečvou, Přerov)",
+        "Zlínský kraj (Bystřice pod Hostýnem, Holešov, Kroměříž, Luhačovice, Otrokovice, Uherské Hradiště, Uherský Brod, Valašské Klobouky, Vizovice, Zlín)"
+      ],
+      "awareness_level": {
+        "color": "yellow",
+        "label": "Moderate",
+        "level": 2,
+        "raw": "2; yellow; Moderate"
+      },
+      "awareness_type": "11; unknown",
+      "certainty": "Unknown",
+      "description": "Od pondělního večera 4. 1. do úterního odpoledne 5. 1. očekáváme čerstvý severní až severozápadní vítr s nárazy 15 až 20 m/s (55 až 70 km/h). Toto je předběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
+      "event": "Výhled jevů",
+      "event_codes": {
+        "SIVS": [
+          "OUTLOOK"
+        ]
+      },
+      "expires": "2027-01-05T18:00:00+01:00",
+      "headline": null,
+      "instruction": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "onset": "2027-01-04T18:00:00+01:00",
+      "orp_codes": [
+        "6101",
+        "6114"
+      ],
+      "relevance": "nearby",
+      "severity": "Unknown",
       "urgency": "Future"
     }
   ]
