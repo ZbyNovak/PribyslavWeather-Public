@@ -6,7 +6,7 @@
     "sent_at": "2027-01-02T10:16:07+01:00",
     "status": "Actual"
   },
-  "checked_at": "2027-01-02T10:54:25Z",
+  "checked_at": "2027-01-02T17:34:28Z",
   "kind": "official_warning_state",
   "official_page_url": "https://www.chmi.cz/predpoved-pocasi/rizika",
   "schema_version": 1,
@@ -18,8 +18,8 @@
   "summary": {
     "max_color": "yellow",
     "nearby_count": 1,
-    "primary_count": 1,
-    "relevant_count": 2
+    "primary_count": 0,
+    "relevant_count": 1
   },
   "territory": {
     "nearby_orp": {
@@ -35,53 +35,6 @@
     }
   },
   "warnings": [
-    {
-      "area_names": [
-        "Hlavní město Praha",
-        "Jihomoravský kraj (Boskovice, Veselí nad Moravou, Znojmo)",
-        "Jihočeský kraj (České Budějovice, Dačice, Jindřichův Hradec, Milevsko, Písek, Soběslav, Tábor, Trhové Sviny, Třeboň, Týn nad Vltavou, Vodňany)",
-        "Kraj Vysočina",
-        "Královéhradecký kraj",
-        "Liberecký kraj",
-        "Moravskoslezský kraj (Bílovec, Bohumín, Český Těšín, Havířov, Hlučín, Karviná, Nový Jičín, Odry, Orlová, Ostrava, Rýmařov, Vítkov)",
-        "Olomoucký kraj (Hranice, Lipník nad Bečvou, Mohelnice, Přerov, Šumperk, Zábřeh)",
-        "Pardubický kraj",
-        "Středočeský kraj (Benešov, Beroun, Brandýs nad Labem-Stará Boleslav, Čáslav, Černošice, Český Brod, Dobříš, Kladno, Kolín, Kralupy nad Vltavou, Kutná Hora, Lysá nad Labem, Mělník, Mladá Boleslav, Mnichovo Hradiště, Neratovice, Nymburk, Poděbrady, Říčany, Sedlčany, Slaný, Vlašim, Votice)",
-        "Zlínský kraj",
-        "Ústecký kraj (Bílina, Děčín, Litoměřice, Litvínov, Louny, Lovosice, Most, Roudnice nad Labem, Rumburk, Teplice, Ústí nad Labem, Varnsdorf, Žatec)"
-      ],
-      "awareness_level": {
-        "color": "yellow",
-        "label": "Moderate",
-        "level": 2,
-        "raw": "2; yellow; Moderate"
-      },
-      "awareness_type": "1; Wind",
-      "certainty": "Likely",
-      "description": "Silný jižní, později západní vítr s nárazy kolem 20 m/s (70 km/h).\n\nMožné komplikace v energetice, lesním hospodářství a dopravě. Možná poškození stromů a lesních porostů. Možné menší škody na energetické infrastruktuře, majetku a zejména starších budovách. Riziko úrazu uvolněnými předměty a zlomenými větvemi. Možné komplikace v dopravě.",
-      "event": "Silný vítr",
-      "event_codes": {
-        "SIVS": [
-          "V.1"
-        ]
-      },
-      "expires": "2027-01-02T13:00:00+01:00",
-      "headline": null,
-      "instruction": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
-      "onset": "2027-01-02T10:12:28+01:00",
-      "orp_codes": [
-        "6101",
-        "6102",
-        "6104",
-        "6108",
-        "6111",
-        "6114",
-        "6115"
-      ],
-      "relevance": "primary",
-      "severity": "Moderate",
-      "urgency": "Immediate"
-    },
     {
       "area_names": [
         "Jihomoravský kraj",
